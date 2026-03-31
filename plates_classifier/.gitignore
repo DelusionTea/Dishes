@@ -7,3 +7,15 @@
 
 # Data exports
 *.csv
+
+# Archives
+*.zip
+
+# Python / tooling
+.venv/
+.hf_cache/
+
+# macOS / junk
+.DS_Store
+**/.DS_Store
+__MACOSX/

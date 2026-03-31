@@ -1,0 +1,9 @@
+# Images
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+
+# Data exports
+*.csv
